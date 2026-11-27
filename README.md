@@ -1,5 +1,7 @@
 # Forge Anywhere · v1.0.41
 
+> 此仓库保留给旧版插件检查更新。源码维护、问题反馈与后续版本发布已迁至 [Forge Anywhere 新仓库](https://github.com/shipenghe/forge-anywhere)。
+
 这个 Chrome / Chromium Manifest V3 扩展将用户选中的网页图片、视频或音频交给已打开的 Forge 或 Tusi 画布，复用画布已有的拖放上传流程。插件需要本地加载，尚未上架。素材需要能由浏览器获取到可上传的文件；受保护或限制访问的来源可能失败。
 
 ## 安装和使用
@@ -105,6 +107,6 @@ npm run package
 
 `npm run build` 生成本地语言资源和视频组装 bundle；`npm run package` 会先构建，再生成 `dist/Forge-Anywhere-v1.0.41.zip`。ZIP 内为 `Forge-Anywhere/` 文件夹，只包含运行所需文件及使用说明、第三方许可证，不包含测试、依赖目录或 Git 历史。`package.json` 的 `private` 仅用于避免意外发布到 npm，与 GitHub 仓库可见性无关。
 
-本仓库是 Forge Anywhere 的唯一维护位置。开发或本地安装时，在 Chrome 中加载本仓库根目录。由旧目录改为从新目录加载时，浏览器可能分配新的扩展 ID，需要重新设置语言、网站权限和接收画布。
+Forge Anywhere 的维护位置是 [新仓库](https://github.com/shipenghe/forge-anywhere)。开发或本地安装时，在 Chrome 中加载该仓库根目录。由旧目录改为从新目录加载时，浏览器可能分配新的扩展 ID，需要重新设置语言、网站权限和接收画布。
 
 视频回归使用 `fixtures/remux-sample.mp4`，由测试画面和正弦波生成；普通测试无需 FFmpeg。可选再生成方式见 [fixtures/README.md](fixtures/README.md)。

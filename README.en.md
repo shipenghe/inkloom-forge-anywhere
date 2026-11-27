@@ -1,5 +1,7 @@
 # Forge Anywhere · v1.0.41
 
+> This repository remains available for update checks by older extension versions. Source maintenance, issue reports, and future releases have moved to the [new Forge Anywhere repository](https://github.com/shipenghe/forge-anywhere).
+
 Send inspiration to your canvas. Send images, videos and audio from webpages to an open Forge or Tusi canvas.
 
 ## Install
@@ -73,7 +75,7 @@ If something fails, report the page URL, the steps you took, and a screenshot of
 
 ## Standalone development
 
-This is the sole maintenance repository for Forge Anywhere. Its root contains `manifest.json` and can be loaded as an unpacked extension. Node.js 20 or later is required.
+The [new repository](https://github.com/shipenghe/forge-anywhere) is the maintenance location for Forge Anywhere. Its root contains `manifest.json` and can be loaded as an unpacked extension. Node.js 20 or later is required.
 
 ```sh
 npm ci
